@@ -1,28 +1,28 @@
 # Compound Interest Calculator
 
-My first quantitative development learning project. I wanted to translate the standard compound-interest and ordinary-annuity equations into a Python command-line calculator.
+My first Python project for quantitative development. I set out to calculate the future value of an initial deposit and recurring contributions using the standard compound interest and ordinary annuity formula.
 
-## Project history
+**Status:** In development — validation fix pending.
 
-- `original_attempt.py` preserves my submitted first implementation, including a validation bug.
-- `compound_interest.py` is a reviewed reference revision with input validation, a zero-rate branch and stable numerical calculations. These review changes are not presented as my independently written work.
-- `test_compound_interest.py` contains review tests, including an independent period-by-period reference calculation.
+## Run my code
 
-## Run
-
-```sh
-python3 compound_interest.py
-python3 -m unittest -v
+```bash
+python3 CompundInterestCalc.py
 ```
 
-## Model
+The program takes an initial deposit, nominal annual interest rate, contribution per compounding period, annual or monthly compounding frequency (1 or 12), and duration in years.
 
-Nominal annual interest, compounded annually (1) or monthly (12). Contributions are made at the end of each compounding period. All money amounts are non-negative; durations must represent whole compounding periods. The formula is the standard future value of a lump sum plus an ordinary annuity. It assumes a constant rate and no fees or taxes.
+## What I practised
 
-Example: $1,000 initial deposit, 5% nominal annual interest, $100 per year, annual compounding for 2 years produces $1,307.50, including $107.50 of interest.
+- User input and numeric type conversion
+- Translating a mathematical formula into Python arithmetic
+- Exponentiation, conditional logic and debugging
 
-## Review results
+## Model assumptions
 
-The original validation condition rejected every frequency. The reviewed revision passed 20 cases (10 balance comparisons and 10 invalid inputs) in a local Python test run. My next task is to implement and explain the fixes myself before claiming these skills as demonstrated independently.
+Contributions occur at the end of each compounding period. The rate is constant, with no fees or taxes. The formula calculates both the final balance and interest earned.
 
-Status: first implementation submitted; reviewed reference tested; independent revision pending.
+## Review
+
+See [TEST_RESULTS.md](TEST_RESULTS.md) for tests performed on my submitted source and annotated findings. The current version has a known Boolean validation bug that prevents valid inputs from reaching the calculation. I will implement the corrections myself.
+
