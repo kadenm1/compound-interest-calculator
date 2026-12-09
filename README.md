@@ -8,6 +8,10 @@ My first Python project for quantitative development. I set out to calculate the
 
 After testing V1, I researched the programming concepts I was struggling with and applied what I learned to my existing code. In V2, I corrected the Boolean validation condition, removed an unused variable, introduced exception handling, added negative-value checks and formatted the monetary outputs. Retesting showed that annual and monthly calculations now work correctly. Further validation and zero-interest handling remain to be completed.
 
+## Purpose and design
+
+I want the calculator to serve two purposes: estimate compound growth with interest and project total accumulated savings without interest. I deliberately allow 0% so users can calculate how much they will save through regular contributions alone. This second mode is a design requirement, not yet a working V2 feature: the zero-interest calculation still needs to be implemented in V3.
+
 ## Run my code
 
 ```bash

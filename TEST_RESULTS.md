@@ -19,6 +19,10 @@ Inputs: initial deposit, nominal annual interest percentage, contribution per pe
 
 **Original suite: V1 2/6 (33.3%); V2 5/6 (83.3%). Improvement: 50 percentage points.**
 
+### Design requirement: savings projection at 0% interest
+
+I intentionally allow a 0% interest rate so users can project their accumulated savings from an initial deposit and regular contributions without earning interest. My aim is a multifunctional calculator: compound growth when interest is positive, and contribution-only savings projection when it is zero. For example, $1,000 initially plus $100 per month for two years at 0% should return $3,400.00, with $0.00 interest earned. V2 accepts zero as an input but still divides by zero; implementing this requirement and passing its regression test is a V3 objective.
+
 ### Additional V2 edge cases
 
 Validation expectations here assume a savings model with finite nonnegative deposits, contributions, rates and durations, with whole compounding periods.
